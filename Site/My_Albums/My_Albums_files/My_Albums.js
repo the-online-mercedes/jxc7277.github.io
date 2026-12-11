@@ -1,4 +1,4 @@
-// Created by iWeb 3.0.2 local-build-20261124
+// Created by iWeb 3.0.2 local-build-20261211
 
 function createMediaStream_id4()
 {return IWCreateMediaCollection("https://jxc7277.github.io/Site/My_Albums/My_Albums_files/rss.xml",true,255,["No photos yet","%d photo","%d photos"],["","%d clip","%d clips"]);}
