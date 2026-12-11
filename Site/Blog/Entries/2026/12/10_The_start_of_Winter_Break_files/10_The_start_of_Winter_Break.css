@@ -59,13 +59,11 @@
     opacity: 1.00;
 }
 .style_SkipStroke_7 {
-    background: transparent;
-    float: none;
-    margin: 0px;
+    background: transparent url(Header_PaperBG_2.jpg) repeat scroll top left;
     opacity: 1.00;
 }
 .style_SkipStroke_8 {
-    background: transparent url(Header_PaperBG_2.jpg) repeat scroll top left;
+    background: transparent;
     opacity: 1.00;
 }
 .style_SkipStroke_9 {
@@ -274,25 +272,17 @@
     background: transparent url(Header_PaperBG.jpg) repeat scroll top left;
     opacity: 1.00;
 }
-.graphic_textbox_layout_style_default_External_100_100 {
+.graphic_textbox_layout_style_default_External_298_30 {
     position: relative;
 }
 .graphic_textbox_layout_style_default {
     padding: 4px;
 }
-.graphic_textbox_layout_style_default_External_298_30 {
-    position: relative;
-}
 .graphic_textbox_layout_style_default_External_292_30 {
-    position: relative;
-}
-.graphic_textbox_layout_style_default_External_92_92 {
     position: relative;
 }
 .graphic_textbox_style_default_SkipStroke {
     background: transparent;
-    float: none;
-    margin: 0px;
     opacity: 1.00;
 }
 a {
